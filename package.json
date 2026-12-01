@@ -5,6 +5,7 @@
 	"scripts": {
 		"main": "node src/bin/main.ts",
 		"register": "node src/bin/register.ts",
+		"invite": "node src/bin/invite.ts",
 		"typecheck": "tsc --noEmit",
 		"lint": "oxlint",
 		"lint:fix": "oxlint --fix",
